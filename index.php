@@ -1,6 +1,7 @@
 <?php
-// Include the class file
 require 'ClassAutoLoad.php';
-$layout->header($conf);
-$forms->signup();
-$layout->footer($conf);
+$ObjLayout->header($conf);
+$ObjLayout->nav($conf);
+$ObjLayout->banner($conf);
+$ObjLayout->content($conf);
+$ObjLayout->footer($conf);
